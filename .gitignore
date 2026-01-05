@@ -1,0 +1,31 @@
+# Dependências
+node_modules/
+.pnp
+.pnp.js
+
+# Produção / Build (arquivos gerados pelo compilador)
+dist/
+build/
+out/
+.next/
+
+# Logs de erro
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Variáveis de ambiente (Segurança: NUNCA envie isso)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Arquivos do Sistema Operacional
+.DS_Store
+Thumbs.db
+
+# Configurações de editores (opcional)
+.vscode/
+.idea/
+*.swp
