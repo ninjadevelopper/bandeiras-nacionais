@@ -1,0 +1,5 @@
+{
+  "name": "BlockVerse - Interactive Grid Explorer",
+  "description": "A high-performance interactive grid application featuring a sandbox 'painting' mode and a challenging 'Random Path' game mode with hidden paths across 55 rows.",
+  "requestFramePermissions": []
+}
